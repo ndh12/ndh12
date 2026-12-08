@@ -1,4 +1,4 @@
-### Hi, I'm Dohyeon 👋 &nbsp;<sub>나도현</sub>
+### Hi, I'm nd1hxm 👋
 
 I'm a student builder from Korea who turns everyday problems into working products — mostly **AI‑powered mobile apps and agents**. I design, code and ship end‑to‑end: on‑device ML, mobile clients, serverless backends, and LLM agents that actually do work.
 
@@ -12,7 +12,7 @@ I'm a student builder from Korea who turns everyday problems into working produc
 |---|---|---|
 | 🪨 **LUKE** <sub>(private · team project)</sub> | Walking game where a real stone you photograph becomes a one‑of‑a‑kind character that pulls you outside. On‑device stone detection (**94.3%** accuracy), MediaPipe segmentation, GPS‑verified walks, server‑side physics re‑simulation for anti‑cheat rankings. **Contest finalist** (Digital Saessak CODE 2026) — I lead a team of 3 | React Native · Cloudflare Workers · D1 · Durable Objects · MobileNetV3 |
 | 🤖 **[JARVIS](https://github.com/ndh12/jarvis)** | Self‑hosted AI agent for a small IT business: voice on phone → live retail pricing → compatibility checks → stamped Excel quotation. LLM proposes actions, server validates before executing. Local Whisper, inventory, Google Calendar sync | Python · FastAPI · SQLite · Whisper (MLX) · React |
-| 🍊 **[SPRINTER](https://github.com/ndh12/SPRINTER)** | App that gets students to actually start studying: on‑device eye‑closure (PERCLOS) drowsiness detection, book recognition to dismiss alarms, Android app blocking. Solo — planning, design and development | JavaScript · MediaPipe · Android · Firebase · Cloudflare |
+| 🍊 **[SPRINTER](https://github.com/ndh12/sprinter-app)** | App that gets students to actually start studying: on‑device eye‑closure (PERCLOS) drowsiness detection, book recognition to dismiss alarms, Android app blocking. Solo — planning, design and development | JavaScript · MediaPipe · Android · Firebase · Cloudflare |
 | ✈️ **AI Travel Planner** <sub>(private)</sub> | Generates a packing checklist from destination, activities and weather forecast with Gemini. Built during an LG AI program | Flutter · Firebase · Gemini API |
 | 📦 **[PC‑ERP Pro](https://github.com/ndh12/pc-erp-pro)** | Inventory & ERP for a PC store — HQ/store stock, transfers, vendors, serial tracking | React · Firebase |
 
@@ -28,7 +28,7 @@ I'm a student builder from Korea who turns everyday problems into working produc
 - **Digital Saessak Problem‑Solving Contest 2026 (CODE)** — finalist, team lead (LUKE)
 - **LG AI program** — AI Travel Planner
 - **KAIST IP Business Modeling** — market discovery & pitching
-- **Chonnam National Univ. Science Gifted Education Center** (2024) — Python, pandas, regression/KNN
+- **University science gifted education program** (2024) — Python, pandas, regression/KNN
 - Hackathon (2024) · Autonomous Convergence Research Competition (2024)
 
 ---
